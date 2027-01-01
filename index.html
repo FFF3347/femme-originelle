@@ -43,7 +43,7 @@ section{padding:4.5rem 1.5rem;}
 .carte h3{font-size:1.25rem; margin:0.4rem 0 0.2rem;}
 .carte .format{color:var(--clair); font-style:italic; font-size:0.92rem; margin-bottom:0.9rem;}
 .carte p{font-size:0.95rem; margin:0 0 1.4rem; flex:1;}
-.carte a{color:var(--teal); font-weight:500; font-size:0.88rem; letter-spacing:0.05em; text-decoration:none; border-bottom:1px solid var(--or); align-self:flex-start; padding-bottom:2px;}
+.carte .tarif{font-family:'Fraunces',serif;font-size:1.35rem;color:var(--teal);margin:0 0 1rem}.carte .tarif span{font-family:'Jost',sans-serif;font-size:.85rem;color:var(--clair)}.consultations{background:var(--porcelaine);text-align:center}.consultations h2{text-align:center;font-size:1.5rem;margin:0 0 1rem}.consultations p{max-width:42ch;margin:0 auto 1.5rem}.tarifs-consultations{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}.tarifs-consultations div{background:var(--ombre);border-top:2px solid var(--or);padding:1.2rem;min-width:10rem}.tarifs-consultations strong{display:block;font-family:'Fraunces',serif;font-size:1.4rem}.carte a{color:var(--teal); font-weight:500; font-size:0.88rem; letter-spacing:0.05em; text-decoration:none; border-bottom:1px solid var(--or); align-self:flex-start; padding-bottom:2px;}
 .apropos{text-align:center;}
 .apropos p{max-width:40ch; margin:0 auto 1rem;}
 .contact{background:var(--teal); color:var(--porcelaine); text-align:center;}
@@ -83,6 +83,7 @@ footer p{max-width:60ch; margin:0 auto;}
         <div class="n">Accompagnement</div>
         <h3>La Traversée</h3>
         <div class="format">90 jours, huit femmes</div>
+        <div class="tarif">1 090 €</div>
         <p>Un parcours de trois mois, en petit groupe, pour traverser ce qui pèse et retrouver une direction qui vous ressemble.</p>
         <a href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20La%20Travers%C3%A9e&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20%C3%A0%20La%20Travers%C3%A9e.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AQuelques%20mots%20sur%20ma%20situation%20%3A%20">Candidater</a>
       </article>
@@ -90,21 +91,35 @@ footer p{max-width:60ch; margin:0 auto;}
         <div class="n">Cercle</div>
         <h3>Les Tables</h3>
         <div class="format">Cercles de dix dirigeantes</div>
+        <div class="tarif">1 190 € <span>/ an</span></div>
         <p>Un cercle régulier entre dirigeantes, dans la confidentialité, pour penser et décider avec justesse.</p>
         <a href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20Les%20Tables&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20%C3%A0%20Les%20Tables.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMa%20fonction%20%3A%20%0D%0AQuelques%20mots%20sur%20ma%20situation%20%3A%20">Candidater</a>
       </article>
       <article class="carte">
         <div class="n">Certification</div>
         <h3>La Transmission</h3>
-        <div class="format">Certification et licence</div>
+        <div class="format">Certification et licence · liste d’attente</div>
+        <div class="tarif">2 200 €</div>
         <p>Pour celles qui souhaitent porter la méthode Femme Originelle auprès d'autres femmes, avec un cadre et une licence.</p>
-        <a href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20La%20Transmission&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20%C3%A0%20La%20Transmission.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20parcours%20%3A%20%0D%0AQuelques%20mots%20sur%20mon%20projet%20%3A%20">Candidater</a>
+        <a href="mailto:nadege@femmeoriginelle.fr?subject=Liste%20d%27attente%20La%20Transmission&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20rejoindre%20la%20liste%20d%27attente%20de%20La%20Transmission.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20parcours%20%3A%20%0D%0AQuelques%20mots%20sur%20mon%20projet%20%3A%20">Rejoindre la liste d’attente</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="intro"><div class="wrap"><p class="citation">Le Chemin Originel</p><p>Un parcours de 12 semaines, à votre rythme, en quatre mouvements : Alléger, Apaiser, Vitaliser, Intégration.</p><p><a href="le-chemin-originel.html">Découvrir Le Chemin Originel</a></p></div></section>
+<section class="intro"><div class="wrap"><p class="citation">Le Chemin Originel</p><p>Un parcours de 12 semaines, à votre rythme, en quatre mouvements : Alléger, Apaiser, Vitaliser, Intégration.</p><p><strong>690 €</strong> · paiement en 3 fois possible · candidature par mail</p><p><a href="le-chemin-originel.html">Découvrir Le Chemin Originel</a></p></div></section>
+<section class="consultations" id="consultations">
+  <div class="wrap">
+    <h2>Consultations</h2>
+    <p>Des rendez-vous individuels avec Nadège, en complément des accompagnements.</p>
+    <div class="tarifs-consultations">
+      <div><strong>80 €</strong>Bilan</div>
+      <div><strong>65 €</strong>Suivi</div>
+      <div><strong>90 €</strong>Drainage</div>
+    </div>
+  </div>
+</section>
+
 <section class="apropos" id="apropos">
   <div class="wrap">
     <h2>Nadège</h2>
