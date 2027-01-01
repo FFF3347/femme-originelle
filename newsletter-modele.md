@@ -18,7 +18,7 @@ Chaque mois, je vous écrirai une lettre douce et concrète : naturopathie, gest
 Si un accompagnement vous appelle, trois portes :
 
 - **Code Originel** — première porte en autonomie, 97 € déductibles de l'Espace Originel sous 30 jours.
-- **Espace Originel** — parcours 12 semaines en autonomie, 690 €, paiement en 3 fois possible.
+- **Espace Originel** — parcours 12 semaines en autonomie, 690 €, paiement fractionné à confirmer.
 - **Diamant Originel** — accompagnement de près sur candidature, 6 femmes maximum, 4 900 € la première année.
 - Après un parcours : abonnement de continuité 59 €/mois.
 
