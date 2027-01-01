@@ -22,7 +22,7 @@ renvoi vers la candidature.
 
 | Offre confirmée | Prix | Lien à transmettre après acceptation | Payment Link test direct |
 |---|---:|---|---|
-| Le Chemin Originel | 690 € | `paiement-apres-candidature.html?offre=chemin-originel-690` | https://buy.stripe.com/test_aFa4gz1tp9PL1zA7qU9MY05 |
+| Le Chemin Originel | 690 € | `paiement-apres-candidature.html?offre=chemin-originel-690` | https://buy.stripe.com/test_4gM28r3Bne617Q2gLa9MY05 |
 | Le Chemin Originel, 1re échéance sur 3 | 230 € | `paiement-apres-candidature.html?offre=chemin-originel-230` | https://buy.stripe.com/test_fZu28r9ZL9PLfiu7aA9MY04 |
 | La Traversée | 1 090 € | `paiement-apres-candidature.html?offre=traversee-1090` | https://buy.stripe.com/test_28E9ATfk5e61gmy66w9MY03 |
 | Consultation bilan | 80 € | `paiement-apres-candidature.html?offre=bilan-80` | https://buy.stripe.com/test_bJe14nfk54vrfiu7aA9MY02 |
