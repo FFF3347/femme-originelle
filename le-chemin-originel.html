@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Chemin Originel — Femme Originelle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelaine:#F5F2ED; --porcelaine-ombree:#EEE8DF;
+  --teal:#11262C; --teal-profond:#081619; --teal-clair:#21606D;
+  --or:#C4A882; --or-profond:#A9895F;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:var(--teal-profond); } }
+:root[data-theme="dark"]{ --bg:var(--teal-profond); }
+*{box-sizing:border-box;}
+body{margin:0; background:var(--porcelaine); color:var(--teal); font-family:'Jost',sans-serif; font-weight:300; line-height:1.7;}
+h1,h2,.signature,.citation{font-family:'Fraunces',serif; font-weight:600;}
+section{padding:4rem 1.5rem;}
+.wrap{max-width:46ch; margin:0 auto;}
+.hero{background:var(--teal-profond); color:var(--porcelaine); text-align:center; padding:5rem 1.5rem 4rem;}
+.hero .eyebrow{font-weight:300; letter-spacing:0.18em; text-transform:uppercase; color:var(--or); font-size:0.78rem; margin-bottom:1.3rem;}
+.hero h1{font-size:1.9rem; line-height:1.35; margin:0 0 1.3rem;}
+.hero p{color:var(--porcelaine-ombree); font-size:1rem; max-width:38ch; margin:0 auto;}
+.cta{
+  display:inline-block; margin-top:2.2rem; padding:0.9rem 2.2rem;
+  background:var(--or); color:var(--teal-profond); text-decoration:none;
+  font-family:'Jost'; letter-spacing:0.06em; font-weight:500; border-radius:2px; font-size:0.9rem;
+}
+.hero .cta{margin-top:2.2rem;}
+.programme-infos{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem;
+  background:var(--teal); padding:0 1.5rem 3rem;
+  border-top:1px solid var(--or);
+  max-width:40rem; margin:0 auto;
+}
+.programme-infos .info{display:flex; flex-direction:column; align-items:center; text-align:center; padding-top:1.8rem;}
+.programme-infos .chiffre{font-family:'Fraunces'; font-weight:600; color:var(--or); font-size:1.5rem; line-height:1;}
+.programme-infos .libelle{font-size:0.72rem; color:var(--porcelaine-ombree); margin-top:0.4rem; letter-spacing:0.03em;}
+.miroir{background:var(--porcelaine);}
+.portraits{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; max-width:40rem; margin:3rem auto 0;}
+.portraits figure{margin:0; text-align:center;}
+.portraits svg{width:100%; height:auto; display:block;}
+.portraits .arche{fill:var(--teal); stroke:var(--or); stroke-width:0.8;}
+.portraits .trait{fill:none; stroke:var(--or); stroke-width:1.1; stroke-linecap:round; stroke-linejoin:round;}
+.portraits figcaption{font-family:'Fraunces'; font-style:italic; font-size:0.85rem; color:var(--teal-clair); margin-top:0.7rem; line-height:1.4;}
+.miroir p{font-size:1.05rem; margin-bottom:1rem;}
+.declic{background:var(--porcelaine-ombree); border-top:1px solid var(--or); border-bottom:1px solid var(--or);}
+.citation{font-style:italic; font-size:1.15rem; color:var(--teal-clair); text-align:center; margin:0 0 1.3rem;}
+.chemin{background:var(--teal); color:var(--porcelaine);}
+.chemin h2{color:var(--porcelaine); text-align:center; margin-bottom:2.2rem; font-size:1.4rem;}
+.module{border-left:2px solid var(--or); padding-left:1.1rem; margin-bottom:1.6rem;}
+.module .n{color:var(--or); font-size:0.78rem; letter-spacing:0.1em; text-transform:uppercase;}
+.module h3{font-family:'Fraunces'; font-size:1.05rem; margin:0.2rem 0 0.4rem;}
+.module p{color:var(--porcelaine-ombree); font-size:0.95rem; margin:0;}
+.changements ul{list-style:none; padding:0; margin:0;}
+.changements li{padding:0.9rem 0; border-bottom:1px solid var(--porcelaine-ombree); font-size:1rem;}
+.pourqui{background:var(--porcelaine-ombree);}
+.pourqui h2{text-align:center; font-size:1.3rem; margin-bottom:1.5rem;}
+.pourqui ul{padding-left:1.2rem; margin-bottom:1.8rem;}
+.pourqui li{margin-bottom:0.7rem;}
+.a-propos{text-align:center;}
+.a-propos h2{font-size:1.3rem; margin-bottom:1rem;}
+.investissement{background:var(--teal-profond); color:var(--porcelaine); text-align:center;}
+.investissement h2{color:var(--porcelaine); font-size:1.3rem; margin-bottom:0.5rem;}
+.prix{font-family:'Fraunces'; font-size:2.4rem; color:var(--or); margin:0.8rem 0 0.3rem;}
+.detail{color:var(--porcelaine-ombree); font-size:0.9rem; margin-bottom:1.8rem;}
+footer{background:var(--teal); color:var(--porcelaine-ombree); text-align:center; padding:2.2rem 1.5rem; font-size:0.78rem; border-top:1px solid var(--or);}
+footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.8rem;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">Femme Originelle</div>
+  <h1>Vous tenez. Depuis longtemps.<br>Mais tenir n'est pas vivre.</h1>
+  <p>Le Chemin Originel est le parcours pour redevenir vous-même, sous ce que vous portez depuis trop longtemps.</p>
+  <a class="cta" href="#investissement">Découvrir le chemin</a>
+</div>
+
+<div class="programme-infos">
+  <div class="info"><span class="chiffre">12</span><span class="libelle">semaines,<br>à votre rythme</span></div>
+  <div class="info"><span class="chiffre">890€</span><span class="libelle">achat unique,<br>accès à vie</span></div>
+  <div class="info"><span class="chiffre">4</span><span class="libelle">modules,<br>vidéo sous-titrée</span></div>
+</div>
+
+<section class="miroir">
+<div class="wrap">
+<p>Vous avez appris à tout porter sans que cela se voit. Le matin, la tête est déjà pleine avant même d'avoir posé un pied par terre. Le soir, le corps est fatigué, mais l'esprit continue de tourner.</p>
+<p>Vous avez essayé des outils, des méthodes, des habitudes. Certains ont fonctionné, un temps. Puis la charge est revenue, presque à l'identique.</p>
+<p>Ce n'est pas un manque de volonté. C'est que personne n'est encore allé chercher ce qui, sous la fatigue, demande vraiment à être entendu.</p>
+</div>
+<div class="portraits">
+  <figure>
+    <svg viewBox="0 0 120 150" role="img" aria-label="Portrait de femme aux cheveux longs">
+      <path class="arche" d="M6 150V62A54 54 0 0 1 114 62V150Z"/>
+      <path class="trait" d="M43 60C40 40 52 35 60 35C70 35 80 42 77 62C80 86 82 102 78 118M43 60C40 86 38 102 42 118"/>
+      <ellipse class="trait" cx="60" cy="63" rx="16" ry="20"/>
+      <path class="trait" d="M54 83V97M66 83V97M18 150C22 124 42 116 60 116C78 116 98 124 102 150"/>
+    </svg>
+    <figcaption>Celle qui porte tout</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="0 0 120 150" role="img" aria-label="Portrait de femme aux cheveux relevés">
+      <path class="arche" d="M6 150V62A54 54 0 0 1 114 62V150Z"/>
+      <circle class="trait" cx="60" cy="33" r="9"/>
+      <path class="trait" d="M44 58C44 44 52 42 60 42C68 42 76 44 76 58"/>
+      <ellipse class="trait" cx="60" cy="63" rx="16" ry="20"/>
+      <path class="trait" d="M54 83V97M66 83V97M18 150C22 124 42 116 60 116C78 116 98 124 102 150"/>
+    </svg>
+    <figcaption>Celle qui tient</figcaption>
+  </figure>
+  <figure>
+    <svg viewBox="0 0 120 150" role="img" aria-label="Portrait de femme aux cheveux courts">
+      <path class="arche" d="M6 150V62A54 54 0 0 1 114 62V150Z"/>
+      <path class="trait" d="M41 66C37 38 83 38 79 66L81 82C70 76 50 76 39 82Z"/>
+      <ellipse class="trait" cx="60" cy="64" rx="16" ry="20"/>
+      <path class="trait" d="M54 84V97M66 84V97M18 150C22 124 42 116 60 116C78 116 98 124 102 150"/>
+    </svg>
+    <figcaption>Celle qui revient à elle</figcaption>
+  </figure>
+</div>
+</section>
+
+<section class="declic">
+<div class="wrap">
+<p class="citation">Les outils apaisent un temps, mais rien ne tient dans la durée tant que la racine n'est pas travaillée.</p>
+<p style="text-align:center; font-size:0.95rem;">C'est là que Le Chemin Originel se distingue : non pas une technique de plus, mais un chemin qui relie la tête, le système nerveux et le corps, jusqu'à la racine commune.</p>
+</div>
+</section>
+
+<section class="chemin">
+<div class="wrap">
+<h2>Un chemin en quatre mouvements</h2>
+
+<div class="module"><div class="n">Module 1</div><h3>Alléger</h3>
+<p>Déposer la charge mentale, voir ce qui pèse vraiment, et cesser de tout porter en silence.</p></div>
+
+<div class="module"><div class="n">Module 2</div><h3>Apaiser</h3>
+<p>Reconnaître les signaux du système nerveux et disposer d'outils qui fonctionnent en pleine tension, pas seulement en théorie.</p></div>
+
+<div class="module"><div class="n">Module 3</div><h3>Vitaliser</h3>
+<p>Réhabiter un corps mis de côté depuis trop longtemps, et retrouver une énergie qui vous appartient.</p></div>
+
+<div class="module"><div class="n">Module 4</div><h3>Intégration</h3>
+<p>Relier les trois mouvements en une pratique qui vous ressemble, et qui continue bien après le programme.</p></div>
+</div>
+</section>
+
+<section class="changements">
+<div class="wrap">
+<h2 style="text-align:center; font-size:1.3rem; margin-bottom:1.5rem;">Ce qui change, concrètement</h2>
+<ul>
+<li>Des soirées où l'esprit se pose enfin, au lieu de continuer à tourner.</li>
+<li>Une tension reconnue avant de devenir une crise, avec un geste immédiat pour la traverser.</li>
+<li>Un corps réhabité, écouté, plutôt que mis en attente derrière tout le reste.</li>
+<li>Des décisions prises en écoutant un signal que vous aviez cessé d'entendre.</li>
+</ul>
+</div>
+</section>
+
+<section class="pourqui">
+<div class="wrap">
+<h2>Pour qui</h2>
+<p style="text-align:center; font-style:italic; color:var(--teal-clair); margin-bottom:1.8rem;">Pour celle qui sait qu'elle est plus que ce qu'elle vit, et qui veut retrouver ce qu'elle est vraiment, avant ce qu'on lui a appris à croire.</p>
+<ul>
+<li>Vous portez une charge que peu de gens autour de vous perçoivent réellement.</li>
+<li>Vous avez déjà essayé plusieurs outils, sans que rien ne tienne durablement.</li>
+<li>Vous cherchez une transformation vérifiable dans votre vie réelle, pas une théorie de plus.</li>
+</ul>
+</div>
+</section>
+
+<section class="a-propos">
+<div class="wrap">
+<h2>Nadège</h2>
+<p>Infirmière diplômée d'État pendant plus de vingt ans, naturopathe certifiée, formée à la réflexologie, au massage, au drainage lymphatique et à l'EFT. Chaque outil du Chemin Originel a d'abord été testé sur elle-même, avant d'être proposé.</p>
+</div>
+</section>
+
+<section class="investissement" id="investissement">
+<div class="wrap">
+<h2>Le Chemin Originel</h2>
+<div class="prix">890€</div>
+<div class="detail">Achat unique · accès à vie · 12 semaines à votre rythme<br>Vidéos sous-titrées, audios et fiches pratiques</div>
+<a class="cta" href="#">Je rejoins le Chemin Originel</a>
+</div>
+</section>
+
+<footer>
+<div class="signature">Femme Originelle</div>
+<p>Cet accompagnement relève du mieux-être et du développement personnel. Il ne se substitue en aucun cas à un avis, un diagnostic ou un traitement médical.</p>
+</footer>
+
+</body>
+</html>
