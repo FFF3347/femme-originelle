@@ -6,31 +6,31 @@ aucune clé dans le code.
 
 ## Principe retenu
 
-Candidature d'abord, confirmation écrite de Nadège, puis envoi du lien de
-paiement par e-mail à la seule personne acceptée. Aucun achat direct public
-sur le site : aucun bouton de paiement sur l'accueil, la page Le Chemin
-Originel, la navigation ou le pied de page.
+Validations Nadège 1er janvier 2027 : Code/Espace Originel en autonomie,
+candidature réservée à Diamant Originel. Paiement et accès Code/Espace à
+regrouper dans Systeme.io, dans les limites de l'abonnement actuel, sans
+surclassement ; vérifier tunnels, règles d'automatisation (limite déjà
+atteinte), paiement et accès membres, signaler toute fonction exigeant un
+plan supérieur et proposer une alternative. Stripe est en validation par
+Nadège : ne pas relier en live, aucun achat direct public sur le site test.
 
 ## Page intégrée (test)
 
 `paiement-apres-candidature.html` : page non reliée depuis le site public,
 hors sitemap, `noindex,nofollow`, bandeau « Mode test » visible.
 Le lien transmis précise l'offre confirmée, par exemple
-`paiement-apres-candidature.html?offre=chemin-originel-690` : seule la carte
+`paiement-apres-candidature.html?offre=espace-originel-690` : seule la carte
 de cette offre s'affiche. Sans paramètre valide, aucun bouton de paiement,
 renvoi vers la candidature.
 
-| Offre confirmée | Prix | Lien à transmettre après acceptation | Payment Link test direct |
+| Offre confirmée | Prix | Lien à transmettre après confirmation | Payment Link test direct |
 |---|---:|---|---|
-| Le Chemin Originel | 690 € | `paiement-apres-candidature.html?offre=chemin-originel-690` | https://buy.stripe.com/test_4gM28r3Bne617Q2gLa9MY05 |
-| Le Chemin Originel, 1re échéance sur 3 | 230 € | `paiement-apres-candidature.html?offre=chemin-originel-230` | https://buy.stripe.com/test_fZu28r9ZL9PLfiu7aA9MY04 |
-| La Traversée | 1 090 € | `paiement-apres-candidature.html?offre=traversee-1090` | https://buy.stripe.com/test_28E9ATfk5e61gmy66w9MY03 |
-| Consultation bilan | 80 € | `paiement-apres-candidature.html?offre=bilan-80` | https://buy.stripe.com/test_bJe14nfk54vrfiu7aA9MY02 |
-| Consultation suivi | 65 € | `paiement-apres-candidature.html?offre=suivi-65` | https://buy.stripe.com/test_6oU9AT1tffa53zMeD29MY01 |
-| Consultation drainage | 90 € | `paiement-apres-candidature.html?offre=drainage-90` | https://buy.stripe.com/test_00waEX9ZL4vrfiu2Uk9MY00 |
+| Espace Originel | 690 € | `paiement-apres-candidature.html?offre=espace-originel-690` | https://buy.stripe.com/test_4gM28r3Bne617Q2gLa9MY05 |
+| Espace Originel, 1re échéance sur 3 | 230 € | `paiement-apres-candidature.html?offre=espace-originel-230` | https://buy.stripe.com/test_fZu28r9ZL9PLfiu7aA9MY04 |
 
-Les Tables 1 190 €/an et La Transmission 2 200 € restent hors Stripe pour
-l'instant, candidature et devis.
+Code Originel 97 €, Diamant Originel 4 900 € et abonnement 59 €/mois : aucun
+lien test créé à ce stade. Anciens produits test (Traversée, consultations)
+retirés du site, non supprimés dans Stripe.
 
 Note échéances : le lien 230 € est un paiement unique libellé « 1re échéance
 sur 3 », pas un abonnement récurrent. Les 2e et 3e échéances devront être
@@ -39,14 +39,14 @@ place avant la vente réelle.
 
 ## Avant tout passage en réel
 
-1. Lever le bandeau Stripe live « Plusieurs fonctionnalités suspendues »
-   (pièces demandées par Stripe, identité, SIRET 89009444400027, adresse,
-   forme juridique) et saisir l'IBAN Indy uniquement dans Stripe, jamais en
-   chat ni dans GitHub.
+1. Validation Stripe live en cours par Nadège (identité représentante).
+   Saisir l'IBAN Indy uniquement dans Stripe, jamais en chat ni dans GitHub.
+   Relier Stripe à Systeme.io seulement une fois le compte validé, si
+   nécessaire et dans les limites de l'abonnement Systeme.io actuel.
 2. Valider CGV, rétractation 14 jours et exceptions, annulation par offre,
    taxes et facturation Indy, avec Nadège.
 3. Créer les Payment Links **live** et les envoyer individuellement par
-   e-mail après candidature acceptée. Ne pas réutiliser la page publique de
+   e-mail après confirmation. Ne pas réutiliser la page publique de
    test avec des liens live sans contrôle d'accès : `noindex` et l'absence de
    lien depuis le site ne sont pas un contrôle d'accès.
 4. Retirer ou désactiver la page de test et les liens test au lancement,

@@ -1,6 +1,6 @@
 # Femme Originelle — Modèle de première lettre (brouillon)
 
-> Brouillon à valider par Nadège. Aucun envoi réel. Outil prévu : Systeme.io (nadege@femmeoriginelle.fr), double opt-in, désinscription dans chaque lettre.
+> Newsletter mensuelle validée par Nadège le 1er janvier 2027 ; texte de cette première lettre encore à relire et valider. Aucun envoi réel. Outil prévu : Systeme.io (nadege@femmeoriginelle.fr), double opt-in, désinscription dans chaque lettre.
 
 **Objet proposé :** Tenir n'est pas vivre — bienvenue chez Femme Originelle
 **Pré-en-tête :** Une première lettre, pour faire connaissance.
@@ -15,15 +15,14 @@ Tenir, beaucoup d'entre nous savent faire. Vivre, c'est autre chose : écouter l
 
 Chaque mois, je vous écrirai une lettre douce et concrète : naturopathie, gestes simples, réflexions. Sans pression, sans promesse tapageuse.
 
-Si un accompagnement vous appelle, trois portes sont ouvertes, sur candidature :
+Si un accompagnement vous appelle, trois portes :
 
-- **La Traversée** — 90 jours, huit femmes, 1 090 €.
-- **Les Tables** — cercle de dix dirigeantes, 1 190 € par an.
-- **La Transmission** — certification et licence, 2 200 €, liste d'attente.
-- **Le Chemin Originel** — parcours 12 semaines, 690 €, paiement en 3 fois possible.
-- Consultations : bilan 80 €, suivi 65 €, drainage 90 €.
+- **Code Originel** — première porte en autonomie, 97 € déductibles de l'Espace Originel sous 30 jours.
+- **Espace Originel** — parcours 12 semaines en autonomie, 690 €, paiement en 3 fois possible.
+- **Diamant Originel** — accompagnement de près sur candidature, 6 femmes maximum, 4 900 € la première année.
+- Après un parcours : abonnement de continuité 59 €/mois.
 
-Pour candidater ou simplement échanger, écrivez-moi : nadege@femmeoriginelle.fr. Je reviens vers vous personnellement.
+Pour candidater au Diamant Originel, écrivez-moi : nadege@femmeoriginelle.fr. Je vous répondrai personnellement sous 5 jours ouvrés. Si votre demande peut correspondre à un accompagnement, je vous proposerai un échange en visio pour en parler.
 
 Avec douceur,
 Nadège
