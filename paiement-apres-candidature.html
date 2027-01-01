@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paiement après confirmation — Femme Originelle</title>
+<!-- Page de test transmise uniquement après confirmation écrite de Nadège.
+     Non reliée depuis le site public, hors sitemap, noindex/nofollow.
+     Liens Stripe TEST uniquement : aucun encaissement réel.
+     Ne pas réutiliser cette page publique avec des liens live sans contrôle d'accès :
+     en production, envoyer le Payment Link live individuellement par e-mail. -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Page de paiement de test transmise après confirmation. Mode test, aucun encaissement réel.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#081619">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--porcelaine:#F5F2ED;--ombre:#EEE8DF;--teal:#11262C;--profond:#081619;--clair:#21606D;--or:#C4A882;--or-fonce:#7A5C36}
+*{box-sizing:border-box}
+body{margin:0;background:var(--porcelaine);color:var(--teal);font-family:'Jost',sans-serif;font-weight:300;line-height:1.7}
+main{max-width:42rem;margin:auto;padding:3.5rem 1.5rem 4.5rem}
+h1,h2{font-family:'Fraunces',serif;font-weight:600;line-height:1.3}
+h1{font-size:1.9rem;margin:.6rem 0 1rem}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--or-fonce)}
+.test{background:var(--profond);color:var(--porcelaine);border-top:3px solid var(--or);padding:1rem 1.2rem;margin:1.5rem 0}
+.test strong{color:var(--or);letter-spacing:.08em;text-transform:uppercase}
+.carte{background:#fff;border-top:2px solid var(--or);padding:1.8rem 1.5rem;margin:1.4rem 0}
+.carte h2{margin:.2rem 0 .4rem;font-size:1.35rem}
+.tarif{font-family:'Fraunces',serif;font-size:1.6rem;margin:.6rem 0 1.2rem}
+.tarif span{font-family:'Jost',sans-serif;font-size:.9rem;color:var(--clair)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.9rem 2rem;background:var(--or);color:var(--profond);text-decoration:none;font-weight:500;letter-spacing:.04em;border-radius:2px}
+.btn:hover{background:var(--or-fonce);color:#fff}
+.note{font-size:.92rem;color:var(--clair)}
+a.lien{color:var(--clair);display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}
+:focus-visible{outline:3px solid var(--clair);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--profond);color:#F5F2ED;padding:.8rem 1.2rem;z-index:50}
+.skip:focus{left:.5rem;top:.5rem}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style id="harmonisation-charte">
+:root{--ivoire:#F5F2ED;--sable:#EEE8DF;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#11262C;--petrole-profond:#081619;--sarcelle:#416B66;--sauge:#9CAF9A}
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--ivoire);color:var(--petrole)}
+img,video,iframe{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%}
+h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
+.bandeau-or{width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45;text-wrap:balance}
+.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px;max-width:100%;white-space:normal;text-align:center}
+footer{background:var(--petrole-profond)!important;color:var(--sable)!important;border-top:2px solid var(--dore)}
+footer .signature{color:var(--dore)!important}
+.nav,nav[aria-label="Navigation principale"]{background:var(--petrole-profond)!important;border-bottom:1px solid var(--dore)}
+.carte{border-top:2px solid var(--dore);min-width:0}
+.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
+.carte img.img-diamant{object-position:72% 68%}
+.carte img.img-espace{object-position:50% 50%}
+.carte img.img-code{object-position:50% 55%}
+section{padding-left:clamp(1rem,5vw,4rem);padding-right:clamp(1rem,5vw,4rem)}
+main{width:100%}
+.wrap{width:100%;min-width:0}
+.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.pratique .grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.hero h1{font-size:clamp(1.75rem,6vw,3.4rem);text-wrap:balance}
+.hero-photo{width:min(11rem,72vw);height:min(11rem,72vw)}
+form{width:100%}
+@media(min-width:1024px){.offres .wrap{max-width:72rem}.hero h1{font-size:clamp(2.1rem,4vw,3.4rem)}section{padding-top:5rem;padding-bottom:5rem}}
+@media(max-width:768px){
+ .nav,nav[aria-label="Navigation principale"]{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;overflow-x:visible!important;white-space:normal!important;padding-left:.5rem!important;padding-right:.5rem!important}
+ .nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .5rem!important;font-size:.85rem!important;text-align:center}
+ input,select,textarea{font-size:16px!important}
+}
+@media(max-width:430px){
+ section{padding-top:3rem;padding-bottom:3rem}
+ .hero{padding-left:1rem;padding-right:1rem}
+ main{padding-left:1.1rem;padding-right:1.1rem}
+ .carte{padding:1.4rem 1.1rem}
+ .carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}
+ .bandeau-or{font-size:.98rem}
+ .btn,.cta{padding-left:1rem;padding-right:1rem}
+ .tarifs-consultations div{min-width:min(10rem,100%)}
+}
+@media(max-height:500px) and (orientation:landscape){.hero{padding-top:2.5rem;padding-bottom:2.5rem}}
+.cta-sticky{bottom:max(1rem,env(safe-area-inset-bottom))}
+</style></head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bandeau-or">Espace Originel · paiement de test</div><main id="contenu" tabindex="-1">
+<div class="eyebrow">Femme Originelle</div>
+<h1>Paiement après confirmation</h1>
+<p>Page de test interne, en attendant l’ouverture en autonomie via Systeme.io et la validation Stripe. Elle n’est pas reliée au site public : utilisez le lien précis reçu, il affiche l’offre confirmée. Stripe est en validation, aucun lien live.</p>
+
+<p class="test"><strong>Mode test</strong><br>Liens Stripe de test : aucun encaissement réel, ne saisissez pas de vraie carte. Le paiement réel ne sera ouvert qu’après validation de Nadège et de Fred.</p>
+
+<div id="sans-offre" class="carte">
+<h2>Aucune offre sélectionnée</h2>
+<p>Pour tester, ouvrez le lien reçu après confirmation : il précise l’offre. Code et Espace Originel ouvriront en autonomie via Systeme.io ; Diamant Originel se fait sur candidature.</p>
+<p><a class="btn" href="index.html#offres">Voir les offres</a></p>
+<p class="note">Une question ? <a class="lien" href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a></p>
+</div>
+
+<article class="carte" data-offre="espace-originel-690" hidden>
+<h2>Espace Originel</h2>
+<p>Parcours de 12 semaines, règlement en une fois, après confirmation.</p>
+<p class="tarif">690 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_4gM28r3Bne617Q2gLa9MY05">Payer 690 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="espace-originel-230" hidden>
+<h2>Espace Originel — 1<sup>re</sup> échéance sur 3</h2>
+<p>Parcours de 12 semaines, première des trois échéances de 230 €, après confirmation. Les échéances suivantes vous seront transmises selon les modalités confirmées par Nadège.</p>
+<p class="tarif">230 € <span>· 1<sup>re</sup> échéance · paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_fZu28r9ZL9PLfiu7aA9MY04">Payer 230 € (test)</a></p>
+</article>
+
+
+
+
+
+<p class="note">Paiement sécurisé par Stripe : vos données de carte sont traitées par Stripe et ne transitent pas par ce site. Facturation via Indy lorsque l’inscription est confirmée. Voir les <a class="lien" href="cgv.html">conditions générales de vente</a> (brouillon à valider avant toute vente réelle).</p>
+<noscript><p class="note">JavaScript est désactivé : l’offre confirmée ne peut pas s’afficher ici. Écrivez à <a class="lien" href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a>, Nadège vous transmettra le lien correspondant à votre offre confirmée.</p></noscript>
+</main>
+<script>
+(function () {
+  var offre = new URLSearchParams(window.location.search).get('offre');
+  var offres = ['espace-originel-690','espace-originel-230'];
+  if (offres.indexOf(offre) === -1) return;
+  var carte = document.querySelector('[data-offre="' + offre + '"]');
+  if (!carte) return;
+  document.getElementById('sans-offre').hidden = true;
+  carte.hidden = false;
+})();
+</script>
+</body>
+</html>
