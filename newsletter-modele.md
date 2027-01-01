@@ -9,7 +9,7 @@
 
 Bonjour {{ prénom }},
 
-Je suis Nadège, naturopathe, ancienne cadre infirmière. J'ai créé Femme Originelle pour accompagner des femmes à retrouver ce qu'elles sont vraiment, avant ce qu'on leur a appris à croire.
+Je suis Nadège, naturopathe. J’ai exercé pendant 7 ans comme infirmière, infirmière coordinatrice et cadre, et je m’intéresse au développement personnel depuis environ 25 ans. J'ai créé Femme Originelle pour accompagner des femmes à retrouver ce qu'elles sont vraiment, avant ce qu'on leur a appris à croire.
 
 Tenir, beaucoup d'entre nous savent faire. Vivre, c'est autre chose : écouter le corps, le système nerveux, les cycles, et ce qui, plus profondément, fait tenir ou lâcher.
 
