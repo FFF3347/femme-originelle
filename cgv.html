@@ -17,22 +17,50 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>body{margin:0;background:#F5F2ED;color:#11262C;font-family:Jost,sans-serif;line-height:1.7}main{max-width:46rem;margin:auto;padding:3rem 1.5rem}h1,h2{font-family:Fraunces,serif}a{color:#21606D;display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}.brouillon{background:#EEE8DF;border-top:2px solid #C4A882;padding:1rem 1.2rem}:focus-visible{outline:3px solid #21606D;outline-offset:3px}.skip{position:absolute;left:-9999px;top:0;background:#081619;color:#F5F2ED;padding:.8rem 1.2rem;z-index:50}.skip:focus{left:.5rem;top:.5rem}</style><style id="harmonisation-charte">
-:root{--ivoire:#F7F1E6;--sable:#EEE3D2;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#0B2229;--petrole-profond:#07181D;--sarcelle:#416B66;--sauge:#9CAF9A}
-html,body{max-width:100%;overflow-x:hidden}body{background:var(--ivoire);color:var(--petrole)}img{max-width:100%}
-h1,h2,h3{overflow-wrap:break-word}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
-.bandeau-or{box-sizing:border-box;width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45}
-.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px}
+:root{--ivoire:#F5F2ED;--sable:#EEE8DF;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#11262C;--petrole-profond:#081619;--sarcelle:#416B66;--sauge:#9CAF9A}
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--ivoire);color:var(--petrole)}
+img,video,iframe{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%}
+h1,h2,h3,p,li,a,summary{overflow-wrap:break-word}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
+.bandeau-or{width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45;text-wrap:balance}
+.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px;max-width:100%;white-space:normal;text-align:center}
 footer{background:var(--petrole-profond)!important;color:var(--sable)!important;border-top:2px solid var(--dore)}
 footer .signature{color:var(--dore)!important}
 .nav,nav[aria-label="Navigation principale"]{background:var(--petrole-profond)!important;border-bottom:1px solid var(--dore)}
-.carte{border-top:2px solid var(--dore)}.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
-.carte img.img-diamant{object-position:72% 68%}.carte img.img-espace{object-position:50% 50%}.carte img.img-code{object-position:50% 55%}
+.carte{border-top:2px solid var(--dore);min-width:0}
+.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
+.carte img.img-diamant{object-position:72% 68%}
+.carte img.img-espace{object-position:50% 50%}
+.carte img.img-code{object-position:50% 55%}
 section{padding-left:clamp(1rem,5vw,4rem);padding-right:clamp(1rem,5vw,4rem)}
-.wrap{width:100%}.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+main{width:100%}
+.wrap{width:100%;min-width:0}
+.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.pratique .grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.hero h1{font-size:clamp(1.75rem,6vw,3.4rem);text-wrap:balance}
+.hero-photo{width:min(11rem,72vw);height:min(11rem,72vw)}
+form{width:100%}
 @media(min-width:1024px){.offres .wrap{max-width:72rem}.hero h1{font-size:clamp(2.1rem,4vw,3.4rem)}section{padding-top:5rem;padding-bottom:5rem}}
-@media(max-width:430px){section{padding-top:3rem;padding-bottom:3rem}.hero{padding-left:1rem;padding-right:1rem}.carte{padding:1.4rem 1.1rem}.carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}.bandeau-or{font-size:.98rem}}
-@media(max-width:430px){.nav,nav[aria-label="Navigation principale"]{flex-wrap:wrap!important;overflow-x:visible!important;white-space:normal!important}.nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .35rem!important;font-size:.82rem!important}}
+@media(max-width:768px){
+ .nav,nav[aria-label="Navigation principale"]{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;overflow-x:visible!important;white-space:normal!important;padding-left:.5rem!important;padding-right:.5rem!important}
+ .nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .5rem!important;font-size:.85rem!important;text-align:center}
+ input,select,textarea{font-size:16px!important}
+}
+@media(max-width:430px){
+ section{padding-top:3rem;padding-bottom:3rem}
+ .hero{padding-left:1rem;padding-right:1rem}
+ main{padding-left:1.1rem;padding-right:1.1rem}
+ .carte{padding:1.4rem 1.1rem}
+ .carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}
+ .bandeau-or{font-size:.98rem}
+ .btn,.cta{padding-left:1rem;padding-right:1rem}
+ .tarifs-consultations div{min-width:min(10rem,100%)}
+}
 @media(max-height:500px) and (orientation:landscape){.hero{padding-top:2.5rem;padding-bottom:2.5rem}}
+.cta-sticky{bottom:max(1rem,env(safe-area-inset-bottom))}
 </style></head><body><a class="skip" href="#contenu">Aller au contenu</a><div class="bandeau-or">Conditions générales de vente</div><main id="contenu">
 <p><a href="index.html">← Femme Originelle</a></p><h1>Conditions générales de vente</h1>
 <p class="brouillon"><strong>Brouillon à valider par Nadège avant toute vente.</strong> Aucun paiement n’est pris sur ce site de test.</p>
