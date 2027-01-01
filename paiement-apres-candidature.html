@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paiement après candidature — Femme Originelle</title>
+<!-- Page transmise uniquement après candidature acceptée et confirmation écrite de Nadège.
+     Non reliée depuis le site public, hors sitemap, noindex/nofollow.
+     Liens Stripe TEST uniquement : aucun encaissement réel.
+     Ne pas réutiliser cette page publique avec des liens live sans contrôle d'accès :
+     en production, envoyer le Payment Link live individuellement par e-mail. -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Page de paiement transmise après candidature acceptée. Mode test, aucun encaissement réel.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#081619">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--porcelaine:#F5F2ED;--ombre:#EEE8DF;--teal:#11262C;--profond:#081619;--clair:#21606D;--or:#C4A882;--or-fonce:#7A5C36}
+*{box-sizing:border-box}
+body{margin:0;background:var(--porcelaine);color:var(--teal);font-family:'Jost',sans-serif;font-weight:300;line-height:1.7}
+main{max-width:42rem;margin:auto;padding:3.5rem 1.5rem 4.5rem}
+h1,h2{font-family:'Fraunces',serif;font-weight:600;line-height:1.3}
+h1{font-size:1.9rem;margin:.6rem 0 1rem}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--or-fonce)}
+.test{background:var(--profond);color:var(--porcelaine);border-top:3px solid var(--or);padding:1rem 1.2rem;margin:1.5rem 0}
+.test strong{color:var(--or);letter-spacing:.08em;text-transform:uppercase}
+.carte{background:#fff;border-top:2px solid var(--or);padding:1.8rem 1.5rem;margin:1.4rem 0}
+.carte h2{margin:.2rem 0 .4rem;font-size:1.35rem}
+.tarif{font-family:'Fraunces',serif;font-size:1.6rem;margin:.6rem 0 1.2rem}
+.tarif span{font-family:'Jost',sans-serif;font-size:.9rem;color:var(--clair)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.9rem 2rem;background:var(--or);color:var(--profond);text-decoration:none;font-weight:500;letter-spacing:.04em;border-radius:2px}
+.btn:hover{background:var(--or-fonce);color:#fff}
+.note{font-size:.92rem;color:var(--clair)}
+a.lien{color:var(--clair);display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}
+:focus-visible{outline:3px solid var(--clair);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--profond);color:#F5F2ED;padding:.8rem 1.2rem;z-index:50}
+.skip:focus{left:.5rem;top:.5rem}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<main id="contenu" tabindex="-1">
+<div class="eyebrow">Femme Originelle</div>
+<h1>Paiement après candidature</h1>
+<p>Cette page vous est transmise uniquement après l’acceptation de votre candidature et la confirmation écrite de Nadège. Elle n’est pas reliée au site public : utilisez le lien précis reçu par e-mail, il affiche l’offre qui vous a été confirmée.</p>
+
+<p class="test"><strong>Mode test</strong><br>Liens Stripe de test : aucun encaissement réel, ne saisissez pas de vraie carte. Le paiement réel ne sera ouvert qu’après validation de Nadège et de Fred.</p>
+
+<div id="sans-offre" class="carte">
+<h2>Aucune offre sélectionnée</h2>
+<p>Pour payer, ouvrez le lien reçu après l’acceptation de votre candidature : il précise l’offre confirmée. Sans candidature acceptée, commencez par candidater, sans engagement.</p>
+<p><a class="btn" href="index.html#contact">Candidater</a></p>
+<p class="note">Une question ? <a class="lien" href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a></p>
+</div>
+
+<article class="carte" data-offre="chemin-originel-690" hidden>
+<h2>Le Chemin Originel</h2>
+<p>Parcours de 12 semaines, règlement en une fois, après candidature acceptée.</p>
+<p class="tarif">690 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_aFa4gz1tp9PL1zA7qU9MY05">Payer 690 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="chemin-originel-230" hidden>
+<h2>Le Chemin Originel — 1<sup>re</sup> échéance sur 3</h2>
+<p>Parcours de 12 semaines, première des trois échéances de 230 €, après candidature acceptée. Les échéances suivantes vous seront transmises selon les modalités confirmées par Nadège.</p>
+<p class="tarif">230 € <span>· 1<sup>re</sup> échéance · paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_fZu28r9ZL9PLfiu7aA9MY04">Payer 230 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="traversee-1090" hidden>
+<h2>La Traversée</h2>
+<p>Accompagnement de 90 jours, après candidature acceptée.</p>
+<p class="tarif">1 090 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_28E9ATfk5e61gmy66w9MY03">Payer 1 090 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="bilan-80" hidden>
+<h2>Consultation bilan</h2>
+<p>Après confirmation de votre rendez-vous par Nadège.</p>
+<p class="tarif">80 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_bJe14nfk54vrfiu7aA9MY02">Payer 80 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="suivi-65" hidden>
+<h2>Consultation suivi</h2>
+<p>Après confirmation de votre rendez-vous par Nadège.</p>
+<p class="tarif">65 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_6oU9AT1tffa53zMeD29MY01">Payer 65 € (test)</a></p>
+</article>
+
+<article class="carte" data-offre="drainage-90" hidden>
+<h2>Consultation drainage</h2>
+<p>Après confirmation de votre rendez-vous par Nadège.</p>
+<p class="tarif">90 € <span>· paiement test Stripe</span></p>
+<p><a class="btn" rel="nofollow noopener" href="https://buy.stripe.com/test_00waEX9ZL4vrfiu2Uk9MY00">Payer 90 € (test)</a></p>
+</article>
+
+<p class="note">Paiement sécurisé par Stripe : vos données de carte sont traitées par Stripe et ne transitent pas par ce site. Facturation via Indy lorsque l’inscription est confirmée. Voir les <a class="lien" href="cgv.html">conditions générales de vente</a> (brouillon à valider avant toute vente réelle).</p>
+<noscript><p class="note">JavaScript est désactivé : l’offre confirmée ne peut pas s’afficher ici. Écrivez à <a class="lien" href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a>, Nadège vous transmettra le lien correspondant à votre candidature acceptée.</p></noscript>
+</main>
+<script>
+(function () {
+  var offre = new URLSearchParams(window.location.search).get('offre');
+  var offres = ['chemin-originel-690','chemin-originel-230','traversee-1090','bilan-80','suivi-65','drainage-90'];
+  if (offres.indexOf(offre) === -1) return;
+  var carte = document.querySelector('[data-offre="' + offre + '"]');
+  if (!carte) return;
+  document.getElementById('sans-offre').hidden = true;
+  carte.hidden = false;
+})();
+</script>
+</body>
+</html>
