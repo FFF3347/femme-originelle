@@ -1,0 +1,44 @@
+name: Déployer vers Infomaniak
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-infomaniak-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Déploiement FTPS
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Récupérer le site
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Publier sur Infomaniak
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./
+          server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/node_modules/**
+            **/*.md
+            **/paiement-apres-candidature.html
+            **/*.zip
