@@ -14,7 +14,7 @@ Site web de Nadège, naturopathe. Contenu : Nadège. Technique et hébergement :
 ## Validations Nadège — 1er janvier 2027 (branche test, aucun merge)
 
 - Rendu mobile et navigation validés.
-- Offres : Code Originel 97 € déductibles de l'Espace Originel sous 30 jours ; Espace Originel 690 €, 3 fois possible ; Diamant Originel 4 900 € première année, 6 femmes maximum, trajectoire ensuite 7 900 € puis 12 000 à 15 000 € ; abonnement 59 €/mois après parcours.
+- Offres : Code Originel 97 € déductibles de l'Espace Originel sous 30 jours ; Espace Originel 690 €, paiement fractionné à confirmer ; Diamant Originel 4 900 € première année, 6 femmes maximum, trajectoire ensuite 7 900 € puis 12 000 à 15 000 € ; abonnement 59 €/mois après parcours.
 - Candidature réservée à Diamant Originel si Code/Espace ouvrent en autonomie. Réponse personnelle sous 5 jours ouvrés, échange visio proposé si la demande peut correspondre.
 - Newsletter mensuelle validée ; texte de la première lettre encore à relire, aucun envoi.
 - Systeme.io : regrouper newsletter, candidatures, paiement et accès Code/Espace dans l'abonnement actuel, sans surclassement. Limites à vérifier avant ouverture (règles d'automatisation déjà limitées, tunnels, paiement, accès membres) ; si une fonction exige un plan supérieur, signaler et proposer une alternative, ne pas upgrader.
