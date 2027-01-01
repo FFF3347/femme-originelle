@@ -42,10 +42,27 @@ a.lien{color:var(--clair);display:inline-flex;align-items:center;min-height:44px
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-</head>
+<style id="harmonisation-charte">
+:root{--ivoire:#F7F1E6;--sable:#EEE3D2;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#0B2229;--petrole-profond:#07181D;--sarcelle:#416B66;--sauge:#9CAF9A}
+html,body{max-width:100%;overflow-x:hidden}body{background:var(--ivoire);color:var(--petrole)}img{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
+.bandeau-or{box-sizing:border-box;width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45}
+.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px}
+footer{background:var(--petrole-profond)!important;color:var(--sable)!important;border-top:2px solid var(--dore)}
+footer .signature{color:var(--dore)!important}
+.nav,nav[aria-label="Navigation principale"]{background:var(--petrole-profond)!important;border-bottom:1px solid var(--dore)}
+.carte{border-top:2px solid var(--dore)}.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
+.carte img.img-diamant{object-position:72% 68%}.carte img.img-espace{object-position:50% 50%}.carte img.img-code{object-position:50% 55%}
+section{padding-left:clamp(1rem,5vw,4rem);padding-right:clamp(1rem,5vw,4rem)}
+.wrap{width:100%}.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+@media(min-width:1024px){.offres .wrap{max-width:72rem}.hero h1{font-size:clamp(2.1rem,4vw,3.4rem)}section{padding-top:5rem;padding-bottom:5rem}}
+@media(max-width:430px){section{padding-top:3rem;padding-bottom:3rem}.hero{padding-left:1rem;padding-right:1rem}.carte{padding:1.4rem 1.1rem}.carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}.bandeau-or{font-size:.98rem}}
+@media(max-width:430px){.nav,nav[aria-label="Navigation principale"]{flex-wrap:wrap!important;overflow-x:visible!important;white-space:normal!important}.nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .35rem!important;font-size:.82rem!important}}
+@media(max-height:500px) and (orientation:landscape){.hero{padding-top:2.5rem;padding-bottom:2.5rem}}
+</style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<main id="contenu" tabindex="-1">
+<div class="bandeau-or">Espace Originel · paiement de test</div><main id="contenu" tabindex="-1">
 <div class="eyebrow">Femme Originelle</div>
 <h1>Paiement après confirmation</h1>
 <p>Page de test interne, en attendant l’ouverture en autonomie via Systeme.io et la validation Stripe. Elle n’est pas reliée au site public : utilisez le lien précis reçu, il affiche l’offre confirmée. Stripe est en validation, aucun lien live.</p>

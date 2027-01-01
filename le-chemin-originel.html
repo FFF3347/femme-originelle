@@ -110,7 +110,24 @@ section{padding:4rem 1.5rem;}
 footer{background:var(--teal); color:var(--porcelaine-ombree); text-align:center; padding:2.2rem 1.5rem; font-size:0.78rem; border-top:1px solid var(--or);}
 footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.8rem;}
 html{scroll-padding-top:72px}section[id]{scroll-margin-top:72px}:focus-visible{outline:3px solid var(--teal-clair);outline-offset:3px}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}.cta-sticky{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;text-align:center;box-shadow:0 8px 28px rgba(0,0,0,.25);min-height:44px}footer{padding-bottom:6rem}footer a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}.faq details{background:var(--porcelaine);padding:1rem 1.2rem;margin:.7rem 0;border-top:2px solid var(--or)}.faq summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}:focus-visible{outline:3px solid var(--teal-clair);outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}html{scroll-behavior:smooth;scroll-padding-top:72px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}} .skip{position:absolute;left:-9999px;top:0;background:var(--profond,#081619);color:#F5F2ED;padding:.8rem 1.2rem;z-index:50}.skip:focus{left:.5rem;top:.5rem}.hero :focus-visible,nav :focus-visible,.chemin :focus-visible,footer :focus-visible{outline-color:var(--or)}.a-propos img{width:100%;max-width:24rem;height:auto;display:block;margin:0 auto 1.5rem;border-top:2px solid var(--or)}.a-propos img.photo-espace{aspect-ratio:4/5;object-fit:cover;object-position:46% 16%}</style>
-</head>
+<style id="harmonisation-charte">
+:root{--ivoire:#F7F1E6;--sable:#EEE3D2;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#0B2229;--petrole-profond:#07181D;--sarcelle:#416B66;--sauge:#9CAF9A}
+html,body{max-width:100%;overflow-x:hidden}body{background:var(--ivoire);color:var(--petrole)}img{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
+.bandeau-or{box-sizing:border-box;width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45}
+.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px}
+footer{background:var(--petrole-profond)!important;color:var(--sable)!important;border-top:2px solid var(--dore)}
+footer .signature{color:var(--dore)!important}
+.nav,nav[aria-label="Navigation principale"]{background:var(--petrole-profond)!important;border-bottom:1px solid var(--dore)}
+.carte{border-top:2px solid var(--dore)}.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
+.carte img.img-diamant{object-position:72% 68%}.carte img.img-espace{object-position:50% 50%}.carte img.img-code{object-position:50% 55%}
+section{padding-left:clamp(1rem,5vw,4rem);padding-right:clamp(1rem,5vw,4rem)}
+.wrap{width:100%}.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+@media(min-width:1024px){.offres .wrap{max-width:72rem}.hero h1{font-size:clamp(2.1rem,4vw,3.4rem)}section{padding-top:5rem;padding-bottom:5rem}}
+@media(max-width:430px){section{padding-top:3rem;padding-bottom:3rem}.hero{padding-left:1rem;padding-right:1rem}.carte{padding:1.4rem 1.1rem}.carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}.bandeau-or{font-size:.98rem}}
+@media(max-width:430px){.nav,nav[aria-label="Navigation principale"]{flex-wrap:wrap!important;overflow-x:visible!important;white-space:normal!important}.nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .35rem!important;font-size:.82rem!important}}
+@media(max-height:500px) and (orientation:landscape){.hero{padding-top:2.5rem;padding-bottom:2.5rem}}
+</style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <nav aria-label="Navigation principale" style="position:sticky;top:0;z-index:10;background:var(--teal-profond);padding:.35rem 1rem;text-align:center;white-space:nowrap;overflow-x:auto"><a href="index.html" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">← Femme Originelle</a><a href="#faq" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">FAQ</a><a href="index.html#offres" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">Offres</a></nav>
@@ -123,11 +140,7 @@ html{scroll-padding-top:72px}section[id]{scroll-margin-top:72px}:focus-visible{o
   <a class="cta" href="#investissement">Découvrir l’Espace</a>
 </div>
 
-<div class="programme-infos">
-  <div class="info"><span class="chiffre">12</span><span class="libelle">semaines,<br>à votre rythme</span></div>
-  <div class="info"><span class="chiffre">690 €</span><span class="libelle">paiement en 3 fois possible,<br>accès en autonomie</span></div>
-  <div class="info"><span class="chiffre">4</span><span class="libelle">modules,<br>vidéo sous-titrée</span></div>
-</div>
+<div class="bandeau-or">690 € · paiement en 3 fois possible · 12 semaines à votre rythme · 4 modules en autonomie</div>
 
 <section class="miroir">
 <div class="wrap">

@@ -111,7 +111,24 @@ footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.7rem;}
 footer p{max-width:60ch; margin:0 auto;}
 .nav{position:sticky;top:0;background:var(--profond);padding:.35rem 1rem;display:flex;flex-wrap:nowrap;gap:.4rem;justify-content:center;z-index:10;overflow-x:auto;white-space:nowrap}.nav a{color:var(--porcelaine);text-decoration:none;font-size:.88rem;letter-spacing:.03em;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem}.nav a:hover{color:var(--or)}footer a{color:var(--or);display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}@media(max-width:640px){.hero h1{font-size:1.7rem}section{padding:3rem 1.2rem}}
 .newsletter{background:var(--ombre);text-align:center}.newsletter form{max-width:28rem;margin:1.5rem auto 0;display:grid;gap:.8rem;text-align:left}.newsletter input[type=text],.newsletter input[type=email]{width:100%;padding:.85rem 1rem;border:1px solid var(--or);border-radius:2px;background:#fff;font:inherit}.newsletter label{font-size:.9rem}.newsletter .consent{display:flex;gap:.6rem;align-items:flex-start;font-size:.82rem}.newsletter button{cursor:pointer;border:0}.newsletter .note{font-size:.8rem;color:var(--clair)}.pratique,.faq{background:var(--ombre)}.pratique .grille{grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}.faq details{background:var(--porcelaine);padding:1rem 1.2rem;margin:.7rem 0;border-top:2px solid var(--or)}.faq summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}.candidature form{max-width:30rem;margin:1.5rem auto 0;display:grid;gap:.85rem;text-align:left}.candidature label{display:grid;gap:.3rem;font-size:.92rem}.candidature input,.candidature select,.candidature textarea{width:100%;min-height:44px;padding:.8rem 1rem;border:1px solid var(--or);border-radius:2px;background:#fff;font:inherit;color:var(--teal)}.candidature textarea{min-height:7rem}.candidature button{cursor:pointer;border:0;min-height:44px}.confirmation{display:none;background:var(--porcelaine);color:var(--teal);padding:1rem;margin-top:1rem}.confirmation:target{display:block}.reassurance{font-size:.88rem;color:var(--ombre);margin-top:1rem!important}.hero :focus-visible,.nav :focus-visible,.contact :focus-visible,footer :focus-visible{outline-color:var(--or)}.hero-photo{width:11rem;height:11rem;object-fit:cover;border-radius:50%;border:2px solid var(--or);margin:1.6rem auto 0;display:block}.carte img{width:calc(100% + 3rem);height:13rem;object-fit:cover;margin:-1.8rem -1.5rem 1.2rem}.carte img.photo-espace{object-position:46% 15%}@media(max-width:640px){.carte img.photo-espace{object-position:46% 18%}}.apropos img{width:100%;max-width:28rem;height:auto;border-top:2px solid var(--or);margin:0 auto 1.5rem;display:block}</style>
-</head>
+<style id="harmonisation-charte">
+:root{--ivoire:#F7F1E6;--sable:#EEE3D2;--dore:#C4A882;--dore-fonce:#7A5C36;--petrole:#0B2229;--petrole-profond:#07181D;--sarcelle:#416B66;--sauge:#9CAF9A}
+html,body{max-width:100%;overflow-x:hidden}body{background:var(--ivoire);color:var(--petrole)}img{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--dore-fonce)}
+.bandeau-or{box-sizing:border-box;width:100%;background:linear-gradient(90deg,var(--sable),var(--dore) 18%,#D8BE96 50%,var(--dore) 82%,var(--sable));color:var(--petrole-profond);border-top:1px solid #A98B62;border-bottom:1px solid #A98B62;text-align:center;padding:1rem clamp(.8rem,4vw,3rem);font-family:Fraunces,serif;font-weight:600;font-size:clamp(.98rem,2.4vw,1.25rem);line-height:1.45}
+.btn,.cta,button.btn{background:var(--dore);color:var(--petrole-profond);border-radius:2px}
+footer{background:var(--petrole-profond)!important;color:var(--sable)!important;border-top:2px solid var(--dore)}
+footer .signature{color:var(--dore)!important}
+.nav,nav[aria-label="Navigation principale"]{background:var(--petrole-profond)!important;border-bottom:1px solid var(--dore)}
+.carte{border-top:2px solid var(--dore)}.carte img{max-width:none;aspect-ratio:1420/840;height:auto;min-height:0;object-fit:cover}
+.carte img.img-diamant{object-position:72% 68%}.carte img.img-espace{object-position:50% 50%}.carte img.img-code{object-position:50% 55%}
+section{padding-left:clamp(1rem,5vw,4rem);padding-right:clamp(1rem,5vw,4rem)}
+.wrap{width:100%}.grille{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+@media(min-width:1024px){.offres .wrap{max-width:72rem}.hero h1{font-size:clamp(2.1rem,4vw,3.4rem)}section{padding-top:5rem;padding-bottom:5rem}}
+@media(max-width:430px){section{padding-top:3rem;padding-bottom:3rem}.hero{padding-left:1rem;padding-right:1rem}.carte{padding:1.4rem 1.1rem}.carte img{width:calc(100% + 2.2rem);margin:-1.4rem -1.1rem 1.1rem}.bandeau-or{font-size:.98rem}}
+@media(max-width:430px){.nav,nav[aria-label="Navigation principale"]{flex-wrap:wrap!important;overflow-x:visible!important;white-space:normal!important}.nav a,nav[aria-label="Navigation principale"] a{padding:.45rem .35rem!important;font-size:.82rem!important}}
+@media(max-height:500px) and (orientation:landscape){.hero{padding-top:2.5rem;padding-bottom:2.5rem}}
+</style></head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <nav class="nav" aria-label="Navigation principale"><a href="#offres">Offres</a><a href="le-chemin-originel.html">Espace Originel</a><a href="#apropos">Nadège</a><a href="#contact">Candidater</a></nav>
@@ -122,7 +139,7 @@ footer p{max-width:60ch; margin:0 auto;}
   <p>Avant ce qu'on vous a appris à croire.</p><img class="hero-photo" src="images/nadege-portrait.jpg" width="713" height="720" alt="Portrait de Nadège, naturopathe" fetchpriority="high"><p style="margin-top:1rem">Nadège, naturopathe à Pau et en visio, accompagne les femmes qui portent beaucoup.</p>
   <a class="btn" href="#offres">Découvrir les offres</a><p class="reassurance">Code et Espace Originel en autonomie · Diamant Originel sur candidature</p>
 </header>
-<hr class="ligne">
+<div class="bandeau-or">Code Originel · Espace Originel · Diamant Originel</div>
 
 <section class="intro">
   <div class="wrap">
@@ -137,30 +154,30 @@ footer p{max-width:60ch; margin:0 auto;}
     <h2>Trois offres</h2>
     <div class="grille">
       <article class="carte">
-        <img src="images/nadege-code-originel.jpg" width="798" height="800" alt="Nadège, pour le Code Originel" loading="lazy">
+        <img class="img-code" src="images/code-originel-charte.webp" width="1420" height="840" alt="Chemin de pierres au lever du soleil, paysage calme aux tons sable et sauge" loading="lazy">
         <div class="n">Première porte · en autonomie</div>
         <h3>Code Originel</h3>
         <div class="format">Accès en autonomie, ouverture en préparation</div>
         <div class="tarif">97 €</div>
-        <p>Une première porte pour commencer à revenir à vous, à votre rythme. Les 97 € sont déductibles de l’Espace Originel si vous le rejoignez sous 30 jours.</p>
+        <p>Reconnaître les signaux de votre corps, déposer une première charge et commencer à revenir à vous, à votre rythme. Les 97 € sont déductibles de l’Espace Originel si vous le rejoignez sous 30 jours.</p>
         <a href="#newsletter">Être informée de l’ouverture</a>
       </article>
       <article class="carte">
-        <img class="photo-espace" src="images/nadege-espace-originel.jpg" width="741" height="1000" alt="Nadège, pour l’Espace Originel" loading="lazy">
+        <img class="img-espace" src="images/espace-originel-charte.webp" width="1420" height="840" alt="Salon lumineux ouvert sur un jardin, tons ivoire, sable et sauge" loading="lazy">
         <div class="n">Parcours · en autonomie</div>
         <h3>Espace Originel</h3>
         <div class="format">12 semaines, à votre rythme</div>
         <div class="tarif">690 €</div>
-        <p>Le parcours complet, en quatre mouvements : Alléger, Apaiser, Vitaliser, Intégration. Paiement en 3 fois possible.</p>
+        <p>Douze semaines pour alléger, apaiser et vitaliser, jusqu'à réhabiter votre corps et votre vie. Quatre modules en autonomie, paiement en 3 fois possible.</p>
         <a href="le-chemin-originel.html">Découvrir l’Espace Originel</a>
       </article>
       <article class="carte">
-        <img src="images/nadege-diamant-originel.jpg" width="667" height="1000" alt="Nadège, pour le Diamant Originel" loading="lazy">
+        <img class="img-diamant" src="images/diamant-originel-charte.webp" width="1420" height="840" alt="Diamant de cristal projetant un arc-en-ciel sur une surface sable" loading="lazy">
         <div class="n">Accompagnement de près · sur candidature</div>
         <h3>Diamant Originel</h3>
         <div class="format">Première année · 6 femmes maximum</div>
         <div class="tarif">4 900 € <span>première année</span></div>
-        <p>Un accompagnement resserré, en très petit nombre. Trajectoire tarifaire ensuite : 7 900 €, puis 12 000 à 15 000 €.</p>
+        <p>Neuf mois d'accompagnement privé pour reprogrammer votre identité en profondeur et ancrer votre nouvelle façon de vivre, jour après jour. Trajectoire tarifaire ensuite : 7 900 €, puis 12 000 à 15 000 €.</p>
         <a href="#contact" data-offre="Diamant Originel">Candidater</a>
       </article>
     </div>
