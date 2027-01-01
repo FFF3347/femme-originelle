@@ -206,15 +206,11 @@ footer p{max-width:60ch; margin:0 auto;}
 
 <section class="contact candidature" id="contact"><div class="wrap"><h2>Candidater</h2>
 <p>Quelques mots suffisent. Accusé de réception à l’envoi, puis réponse personnelle de Nadège sous 3 jours ouvrés. Sans engagement.</p>
-<!-- À relier à Systeme.io ou au service mail choisi : aucun envoi réel tant que action="#" n’est pas remplacée. -->
-<form action="#" method="post" aria-label="Formulaire de candidature Femme Originelle">
-<label>Prénom<input type="text" name="prenom" autocomplete="given-name" required></label>
-<label>Adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
-<label>Offre<select name="offre" id="offre" required><option>La Traversée</option><option>Les Tables</option><option>Le Chemin Originel</option><option>La Transmission — liste d’attente</option><option>Consultation</option><option>Je ne sais pas encore</option></select></label>
-<label>Quelques mots sur votre situation<textarea name="message" required></textarea></label>
-<button class="btn" type="submit">Envoyer ma candidature</button>
-<p class="reassurance">Vos informations servent uniquement à traiter votre candidature. Voir <a href="mentions-legales.html#confidentialite" style="color:var(--or)">confidentialité</a>. Vous pouvez aussi écrire à <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a>.</p>
-</form><div class="confirmation" id="confirmation" role="status">Merci, votre candidature est bien reçue. Nadège vous répond personnellement sous 3 jours ouvrés.</div>
+<!-- Formulaire candidature Systeme.io intégré : aucun test d'envoi effectué. Lien direct candidature non diffusé publiquement. -->
+<div class="systeme-form" aria-label="Formulaire de candidature Femme Originelle">
+<script id="form-script-tag-26709478" src="https://99e1-nadege.systeme.io/public/remote/page/47d9ca1c06bfbde8d9f4ba4a0d7e5e8dd8d2e36c.js"></script>
+</div>
+<p class="reassurance">Vos informations servent uniquement à traiter votre candidature, via Systeme.io. Voir <a href="mentions-legales.html#confidentialite" style="color:var(--or)">confidentialité</a>. Vous pouvez aussi écrire à <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a>.</p><div class="confirmation" id="confirmation" role="status">Merci, votre candidature est bien reçue. Nadège vous répond personnellement sous 3 jours ouvrés.</div>
 </div></section>
 
 <section class="newsletter" id="newsletter">
@@ -222,14 +218,11 @@ footer p{max-width:60ch; margin:0 auto;}
     <p class="eyebrow">La lettre</p>
     <h2>Recevoir les lettres de Femme Originelle</h2>
     <p>Une lettre mensuelle, douce et sans pression : naturopathie, cycles, corps et ce qui aide à ne plus seulement tenir.</p>
-    <!-- À relier à Systeme.io : remplacer action="#" par le formulaire Systeme.io de nadege@femmeoriginelle.fr, double opt-in activé. Aucune clé ici, aucun envoi réel tant que ce n'est pas relié. -->
-    <form action="#" method="post" aria-label="Inscription à la newsletter Femme Originelle">
-      <label>Prénom<input type="text" name="prenom" autocomplete="given-name" required></label>
-      <label>Adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
-      <label class="consent"><input type="checkbox" name="consentement" required><span>J'accepte de recevoir la lettre de Femme Originelle. Je recevrai un e-mail de confirmation (double opt-in) et je pourrai me désinscrire à tout moment.</span></label>
-      <button class="btn" type="submit">Je m'inscris</button>
-      <p class="note">Vos données servent uniquement à l'envoi de cette lettre, via Systeme.io. Voir <a href="mentions-legales.html#confidentialite">confidentialité</a>.</p>
-    </form>
+    <!-- Formulaire newsletter Systeme.io intégré, double opt-in côté Systeme.io : aucun test d'envoi effectué. -->
+<div class="systeme-form" aria-label="Inscription à la newsletter Femme Originelle">
+<script id="form-script-tag-26709423" src="https://99e1-nadege.systeme.io/public/remote/page/6ebcc9ce2d8d7fc9e4b36fb9fb5f53f0a4efbe07.js"></script>
+</div>
+<p class="note">Vous recevrez un e-mail de confirmation (double opt-in) et pourrez vous désinscrire à tout moment. Vos données servent uniquement à l'envoi de cette lettre, via Systeme.io. Voir <a href="mentions-legales.html#confidentialite">confidentialité</a>. <a href="https://99e1-nadege.systeme.io/newsletter-femme-originelle">Ouvrir le formulaire newsletter</a> si l'intégration ne s'affiche pas.</p>
   </div>
 </section>
 
@@ -240,5 +233,5 @@ footer p{max-width:60ch; margin:0 auto;}
   <p><a href="#newsletter">Newsletter</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">CGV</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a> · <a href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a></p>
 </footer>
 
-<script>document.querySelectorAll("[data-offre]").forEach(a=>a.addEventListener("click",()=>{const s=document.getElementById("offre");if(s)s.value=a.dataset.offre;}));</script><!-- STRIPE_PLACEHOLDER: liens Payment Links à brancher après candidature acceptée, voir stripe-preparation.md --></body>
+<!-- Sélection offre via formulaire Systeme.io candidature --><!-- STRIPE_PLACEHOLDER: liens Payment Links à brancher après candidature acceptée, voir stripe-preparation.md --></body>
 </html>
