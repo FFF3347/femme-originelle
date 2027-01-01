@@ -15,7 +15,7 @@
 :root{
   --porcelaine:#F5F2ED; --porcelaine-ombree:#EEE8DF;
   --teal:#11262C; --teal-profond:#081619; --teal-clair:#21606D;
-  --or:#C4A882; --or-profond:#A9895F;
+  --or:#C4A882; --or-profond:#7A5C36;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
@@ -75,10 +75,10 @@ section{padding:4rem 1.5rem;}
 .detail{color:var(--porcelaine-ombree); font-size:0.9rem; margin-bottom:1.8rem;}
 footer{background:var(--teal); color:var(--porcelaine-ombree); text-align:center; padding:2.2rem 1.5rem; font-size:0.78rem; border-top:1px solid var(--or);}
 footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.8rem;}
-</style>
+html{scroll-padding-top:72px}section[id]{scroll-margin-top:72px}:focus-visible{outline:3px solid var(--teal-clair);outline-offset:3px}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}.cta-sticky{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;text-align:center;box-shadow:0 8px 28px rgba(0,0,0,.25);min-height:44px}footer{padding-bottom:6rem}footer a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}.faq details{background:var(--porcelaine);padding:1rem 1.2rem;margin:.7rem 0;border-top:2px solid var(--or)}.faq summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}</style>
 </head>
 <body>
-<nav style="background:var(--teal-profond);padding:1rem 1.5rem;text-align:center"><a href="index.html" style="color:var(--porcelaine);text-decoration:none">← Femme Originelle</a></nav>
+<nav style="position:sticky;top:0;z-index:10;background:var(--teal-profond);padding:.35rem 1rem;text-align:center;white-space:nowrap;overflow-x:auto"><a href="index.html" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">← Femme Originelle</a><a href="#faq" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">FAQ</a><a href="index.html#contact" style="color:var(--porcelaine);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem">Candidater</a></nav>
 
 <div class="hero">
   <div class="eyebrow">Femme Originelle</div>
@@ -89,7 +89,7 @@ footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.8rem;}
 
 <div class="programme-infos">
   <div class="info"><span class="chiffre">12</span><span class="libelle">semaines,<br>à votre rythme</span></div>
-  <div class="info"><span class="chiffre">690 €</span><span class="libelle">paiement en 3 fois,<br>candidature par mail</span></div>
+  <div class="info"><span class="chiffre">690 €</span><span class="libelle">paiement en 3 fois,<br>candidature sans engagement</span></div>
   <div class="info"><span class="chiffre">4</span><span class="libelle">modules,<br>vidéo sous-titrée</span></div>
 </div>
 
@@ -187,20 +187,28 @@ footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.8rem;}
 </div>
 </section>
 
+<section class="faq" id="faq"><div class="wrap"><h2 style="text-align:center">Informations pratiques et FAQ</h2>
+<p><strong>Format :</strong> 12 semaines à votre rythme, vidéos sous-titrées, audios et fiches pratiques. Accompagnement depuis Pau, en visio si des rendez-vous sont inclus ; modalités exactes confirmées avant inscription.</p>
+<p><strong>Dates :</strong> prochain démarrage à confirmer par Nadège. Candidature sans engagement, accusé de réception, réponse personnelle sous 3 jours ouvrés.</p>
+<details><summary>Combien de temps chaque semaine ?</summary><p>Le parcours est conçu pour avancer à votre rythme sur 12 semaines ; le temps exact dépend de votre pratique personnelle.</p></details>
+<details><summary>Puis-je payer en plusieurs fois ?</summary><p>Oui, paiement en 3 fois possible, modalités confirmées avant inscription.</p></details>
+<details><summary>Cela remplace-t-il un suivi médical ?</summary><p>Non. Cet accompagnement relève du mieux-être et ne se substitue pas à un avis, un diagnostic ou un traitement médical.</p></details>
+<details><summary>Quelles sont les conditions d’annulation ?</summary><p>Voir les <a href="cgv.html">CGV</a>, confirmées avant inscription.</p></details>
+</div></section>
 <section class="investissement" id="investissement">
 <div class="wrap">
 <h2>Le Chemin Originel</h2>
 <div class="prix">690 €</div>
-<div class="detail">Paiement en 3 fois possible · candidature par mail · 12 semaines à votre rythme<br>Vidéos sous-titrées, audios et fiches pratiques</div>
-<a class="cta" href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20Le%20Chemin%20Originel&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20au%20Chemin%20Originel.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AQuelques%20mots%20sur%20ma%20situation%20%3A%20">Candidater par mail</a>
+<div class="detail">Paiement en 3 fois possible · candidature sans engagement · 12 semaines à votre rythme<br>Vidéos sous-titrées, audios et fiches pratiques</div>
+<a class="cta" href="index.html#contact">Candidater</a>
 </div>
 </section>
 
 <footer>
 <div class="signature">Femme Originelle</div>
 <p>Cet accompagnement relève du mieux-être et du développement personnel. Il ne se substitue en aucun cas à un avis, un diagnostic ou un traitement médical.</p>
-<p><a href="index.html" style="color:var(--or)">Accueil</a> · <a href="mentions-legales.html" style="color:var(--or)">Mentions légales</a> · <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a></p>
+<p><a href="index.html" style="color:var(--or)">Accueil</a> · <a href="mentions-legales.html" style="color:var(--or)">Mentions légales</a> · <a href="cgv.html" style="color:var(--or)">CGV</a> · <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a></p>
 </footer>
 
-</body>
+<a class="cta cta-sticky" href="index.html#contact">Candidater au Chemin Originel — 690 €</a></body>
 </html>

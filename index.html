@@ -17,10 +17,10 @@
 :root{
   --porcelaine:#F5F2ED; --ombre:#EEE8DF;
   --teal:#11262C; --profond:#081619; --clair:#21606D;
-  --or:#C4A882; --or-fonce:#A9895F;
+  --or:#C4A882; --or-fonce:#7A5C36;
 }
 *{box-sizing:border-box;}
-html{scroll-behavior:smooth;}
+html{scroll-behavior:smooth;scroll-padding-top:72px}section[id]{scroll-margin-top:72px}:focus-visible{outline:3px solid var(--clair);outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0; background:var(--porcelaine); color:var(--teal); font-family:'Jost',sans-serif; font-weight:300; line-height:1.7;}
 h1,h2,h3,.signature{font-family:'Fraunces',serif; font-weight:600;}
 section{padding:4.5rem 1.5rem;}
@@ -43,7 +43,7 @@ section{padding:4.5rem 1.5rem;}
 .carte h3{font-size:1.25rem; margin:0.4rem 0 0.2rem;}
 .carte .format{color:var(--clair); font-style:italic; font-size:0.92rem; margin-bottom:0.9rem;}
 .carte p{font-size:0.95rem; margin:0 0 1.4rem; flex:1;}
-.carte .tarif{font-family:'Fraunces',serif;font-size:1.35rem;color:var(--teal);margin:0 0 1rem}.carte .tarif span{font-family:'Jost',sans-serif;font-size:.85rem;color:var(--clair)}.consultations{background:var(--porcelaine);text-align:center}.consultations h2{text-align:center;font-size:1.5rem;margin:0 0 1rem}.consultations p{max-width:42ch;margin:0 auto 1.5rem}.tarifs-consultations{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}.tarifs-consultations div{background:var(--ombre);border-top:2px solid var(--or);padding:1.2rem;min-width:10rem}.tarifs-consultations strong{display:block;font-family:'Fraunces',serif;font-size:1.4rem}.carte a{color:var(--teal); font-weight:500; font-size:0.88rem; letter-spacing:0.05em; text-decoration:none; border-bottom:1px solid var(--or); align-self:flex-start; padding-bottom:2px;}
+.carte .tarif{font-family:'Fraunces',serif;font-size:1.35rem;color:var(--teal);margin:0 0 1rem}.carte .tarif span{font-family:'Jost',sans-serif;font-size:.85rem;color:var(--clair)}.consultations{background:var(--porcelaine);text-align:center}.consultations h2{text-align:center;font-size:1.5rem;margin:0 0 1rem}.consultations p{max-width:42ch;margin:0 auto 1.5rem}.tarifs-consultations{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}.tarifs-consultations div{background:var(--ombre);border-top:2px solid var(--or);padding:1.2rem;min-width:10rem}.tarifs-consultations strong{display:block;font-family:'Fraunces',serif;font-size:1.4rem} .carte a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem .2rem;color:var(--teal); font-weight:500; font-size:0.88rem; letter-spacing:0.05em; text-decoration:none; border-bottom:1px solid var(--or); align-self:flex-start; padding-bottom:2px;}
 .apropos{text-align:center;}
 .apropos p{max-width:40ch; margin:0 auto 1rem;}
 .contact{background:var(--teal); color:var(--porcelaine); text-align:center;}
@@ -53,8 +53,8 @@ section{padding:4.5rem 1.5rem;}
 footer{background:var(--profond); color:var(--ombre); text-align:center; padding:2.2rem 1.5rem; font-size:0.78rem;}
 footer .signature{color:var(--or); font-size:1rem; margin-bottom:0.7rem;}
 footer p{max-width:60ch; margin:0 auto;}
-.nav{position:sticky;top:0;background:var(--profond);padding:1rem 1.5rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;z-index:10}.nav a{color:var(--porcelaine);text-decoration:none;font-size:.9rem;letter-spacing:.05em}.nav a:hover{color:var(--or)}footer a{color:var(--or)}@media(max-width:640px){.hero h1{font-size:1.7rem}section{padding:3rem 1.2rem}}
-.newsletter{background:var(--ombre);text-align:center}.newsletter form{max-width:28rem;margin:1.5rem auto 0;display:grid;gap:.8rem;text-align:left}.newsletter input[type=text],.newsletter input[type=email]{width:100%;padding:.85rem 1rem;border:1px solid var(--or);border-radius:2px;background:#fff;font:inherit}.newsletter label{font-size:.9rem}.newsletter .consent{display:flex;gap:.6rem;align-items:flex-start;font-size:.82rem}.newsletter button{cursor:pointer;border:0}.newsletter .note{font-size:.8rem;color:var(--clair)}</style>
+.nav{position:sticky;top:0;background:var(--profond);padding:.35rem 1rem;display:flex;flex-wrap:nowrap;gap:.4rem;justify-content:center;z-index:10;overflow-x:auto;white-space:nowrap}.nav a{color:var(--porcelaine);text-decoration:none;font-size:.88rem;letter-spacing:.03em;display:inline-flex;align-items:center;min-height:44px;padding:.55rem .65rem}.nav a:hover{color:var(--or)}footer a{color:var(--or);display:inline-flex;align-items:center;min-height:44px;padding:.45rem .35rem}@media(max-width:640px){.hero h1{font-size:1.7rem}section{padding:3rem 1.2rem}}
+.newsletter{background:var(--ombre);text-align:center}.newsletter form{max-width:28rem;margin:1.5rem auto 0;display:grid;gap:.8rem;text-align:left}.newsletter input[type=text],.newsletter input[type=email]{width:100%;padding:.85rem 1rem;border:1px solid var(--or);border-radius:2px;background:#fff;font:inherit}.newsletter label{font-size:.9rem}.newsletter .consent{display:flex;gap:.6rem;align-items:flex-start;font-size:.82rem}.newsletter button{cursor:pointer;border:0}.newsletter .note{font-size:.8rem;color:var(--clair)}.pratique,.faq{background:var(--ombre)}.pratique .grille{grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}.faq details{background:var(--porcelaine);padding:1rem 1.2rem;margin:.7rem 0;border-top:2px solid var(--or)}.faq summary{cursor:pointer;font-weight:500;min-height:44px;display:flex;align-items:center}.candidature form{max-width:30rem;margin:1.5rem auto 0;display:grid;gap:.85rem;text-align:left}.candidature label{display:grid;gap:.3rem;font-size:.92rem}.candidature input,.candidature select,.candidature textarea{width:100%;min-height:44px;padding:.8rem 1rem;border:1px solid var(--or);border-radius:2px;background:#fff;font:inherit;color:var(--teal)}.candidature textarea{min-height:7rem}.candidature button{cursor:pointer;border:0;min-height:44px}.confirmation{display:none;background:var(--porcelaine);color:var(--teal);padding:1rem;margin-top:1rem}.confirmation:target{display:block}.reassurance{font-size:.88rem;color:var(--ombre);margin-top:1rem!important}</style>
 </head>
 <body>
 <nav class="nav"><a href="#offres">Offres</a><a href="le-chemin-originel.html">Le Chemin Originel</a><a href="#apropos">Nadège</a><a href="#contact">Candidater</a></nav>
@@ -62,8 +62,8 @@ footer p{max-width:60ch; margin:0 auto;}
 <header class="hero">
   <div class="eyebrow">Femme Originelle</div>
   <h1>Retrouver ce que vous êtes vraiment</h1>
-  <p>Avant ce qu'on vous a appris à croire.</p>
-  <a class="btn" href="#offres">Découvrir les offres</a>
+  <p>Avant ce qu'on vous a appris à croire.</p><p style="margin-top:1rem">Nadège, naturopathe à Pau et en visio, accompagne les femmes qui portent beaucoup.</p>
+  <a class="btn" href="#offres">Découvrir les offres</a><p class="reassurance">Candidature sans engagement · réponse personnelle sous 3 jours ouvrés</p>
 </header>
 <hr class="ligne">
 
@@ -85,7 +85,7 @@ footer p{max-width:60ch; margin:0 auto;}
         <div class="format">90 jours, huit femmes</div>
         <div class="tarif">1 090 €</div>
         <p>Un parcours de trois mois, en petit groupe, pour traverser ce qui pèse et retrouver une direction qui vous ressemble.</p>
-        <a href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20La%20Travers%C3%A9e&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20%C3%A0%20La%20Travers%C3%A9e.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AQuelques%20mots%20sur%20ma%20situation%20%3A%20">Candidater</a>
+        <a href="#contact" data-offre="La Traversée">Candidater</a>
       </article>
       <article class="carte">
         <div class="n">Cercle</div>
@@ -93,7 +93,7 @@ footer p{max-width:60ch; margin:0 auto;}
         <div class="format">Cercles de dix dirigeantes</div>
         <div class="tarif">1 190 € <span>/ an</span></div>
         <p>Un cercle régulier entre dirigeantes, dans la confidentialité, pour penser et décider avec justesse.</p>
-        <a href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20Les%20Tables&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20candidater%20%C3%A0%20Les%20Tables.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMa%20fonction%20%3A%20%0D%0AQuelques%20mots%20sur%20ma%20situation%20%3A%20">Candidater</a>
+        <a href="#contact" data-offre="Les Tables">Candidater</a>
       </article>
       <article class="carte">
         <div class="n">Certification</div>
@@ -101,7 +101,7 @@ footer p{max-width:60ch; margin:0 auto;}
         <div class="format">Certification et licence · liste d’attente</div>
         <div class="tarif">2 200 €</div>
         <p>Pour celles qui souhaitent porter la méthode Femme Originelle auprès d'autres femmes, avec un cadre et une licence.</p>
-        <a href="mailto:nadege@femmeoriginelle.fr?subject=Liste%20d%27attente%20La%20Transmission&body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20rejoindre%20la%20liste%20d%27attente%20de%20La%20Transmission.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20parcours%20%3A%20%0D%0AQuelques%20mots%20sur%20mon%20projet%20%3A%20">Rejoindre la liste d’attente</a>
+        <a href="#contact" data-offre="La Transmission — liste d’attente">Rejoindre la liste d’attente</a>
       </article>
     </div>
   </div>
@@ -120,21 +120,40 @@ footer p{max-width:60ch; margin:0 auto;}
   </div>
 </section>
 
+<section class="pratique" id="pratique"><div class="wrap"><h2 style="text-align:center">Informations pratiques</h2><div class="grille">
+<article class="carte"><h3>Lieu</h3><p>À Pau et en visio, selon l’offre et votre situation. L’adresse exacte est communiquée après candidature.</p></article>
+<article class="carte"><h3>Dates</h3><p>Prochaines dates à confirmer par Nadège. La candidature permet d’être informée en priorité, sans engagement.</p></article>
+<article class="carte"><h3>Rythme</h3><p>La Traversée : 90 jours en petit groupe. Les Tables : cercle régulier de dirigeantes. Le Chemin Originel : 12 semaines à votre rythme.</p></article>
+<article class="carte"><h3>Après candidature</h3><p>Accusé de réception, puis réponse personnelle de Nadège sous 3 jours ouvrés pour vérifier si l’offre vous convient.</p></article>
+</div></div></section>
+<section class="faq" id="faq"><div class="wrap"><h2 style="text-align:center">Questions fréquentes</h2>
+<details><summary>La candidature m’engage-t-elle ?</summary><p>Non. Elle ouvre un échange pour vérifier l’adéquation, le rythme et les modalités avant toute inscription.</p></details>
+<details><summary>Présentiel ou visio ?</summary><p>À Pau et en visio selon l’offre. Le format exact est confirmé avant inscription.</p></details>
+<details><summary>Combien de temps faut-il prévoir ?</summary><p>Le Chemin Originel se suit à votre rythme sur 12 semaines. La Traversée dure 90 jours. Les Tables sont un cercle régulier sur l’année.</p></details>
+<details><summary>Le paiement en plusieurs fois est-il possible ?</summary><p>Le Chemin Originel peut être réglé en 3 fois. Les autres modalités sont précisées après candidature, avant inscription.</p></details>
+<details><summary>Cela remplace-t-il un suivi médical ?</summary><p>Non. Cet accompagnement relève du mieux-être et ne se substitue pas à un avis, un diagnostic ou un traitement médical.</p></details>
+<details><summary>Et si je dois renoncer ?</summary><p>Les conditions d’annulation et de rétractation applicables sont indiquées dans les <a href="cgv.html">CGV</a> et confirmées avant inscription.</p></details>
+</div></section>
 <section class="apropos" id="apropos">
   <div class="wrap">
     <h2>Nadège</h2>
-    <p>Ancienne cadre infirmière, naturopathe certifiée, formée à la réflexologie, au massage, au drainage lymphatique et à l'EFT.</p>
+    <p>Infirmière diplômée d’État pendant plus de vingt ans, naturopathe certifiée, formée à la réflexologie, au massage, au drainage lymphatique et à l’EFT.</p>
     <p>Femme Originelle réunit ces regards : le soin du corps, l'écoute du système nerveux et le travail sur ce qui, plus profondément, fait tenir ou lâcher.</p>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Candidater</h2>
-    <p>Écrivez-moi quelques mots sur votre situation et sur l'offre qui vous appelle. Je reviens vers vous personnellement.</p>
-    <a class="btn" href="mailto:nadege@femmeoriginelle.fr?subject=Candidature%20Femme%20Originelle">Écrire à Nadège</a>
-  </div>
-</section>
+<section class="contact candidature" id="contact"><div class="wrap"><h2>Candidater</h2>
+<p>Quelques mots suffisent. Accusé de réception à l’envoi, puis réponse personnelle de Nadège sous 3 jours ouvrés. Sans engagement.</p>
+<!-- À relier à Systeme.io ou au service mail choisi : aucun envoi réel tant que action="#" n’est pas remplacée. -->
+<form action="#" method="post" aria-label="Formulaire de candidature Femme Originelle">
+<label>Prénom<input type="text" name="prenom" autocomplete="given-name" required></label>
+<label>Adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
+<label>Offre<select name="offre" id="offre" required><option>La Traversée</option><option>Les Tables</option><option>Le Chemin Originel</option><option>La Transmission — liste d’attente</option><option>Consultation</option><option>Je ne sais pas encore</option></select></label>
+<label>Quelques mots sur votre situation<textarea name="message" required></textarea></label>
+<button class="btn" type="submit">Envoyer ma candidature</button>
+<p class="reassurance">Vos informations servent uniquement à traiter votre candidature. Voir <a href="mentions-legales.html#confidentialite" style="color:var(--or)">confidentialité</a>. Vous pouvez aussi écrire à <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a>.</p>
+</form><div class="confirmation" id="confirmation" role="status">Merci, votre candidature est bien reçue. Nadège vous répond personnellement sous 3 jours ouvrés.</div>
+</div></section>
 
 <section class="newsletter" id="newsletter">
   <div class="wrap">
@@ -156,8 +175,8 @@ footer p{max-width:60ch; margin:0 auto;}
   <div class="signature">Femme Originelle</div>
   <p>Cet accompagnement relève du mieux-être et du développement personnel. Il ne se substitue en aucun cas à un avis, un diagnostic ou un traitement médical.</p>
   <p><a href="https://www.instagram.com/femmeoriginelle">Instagram @femmeoriginelle</a> · <a href="https://www.tiktok.com/@femmeoriginelle">TikTok @femmeoriginelle</a> · <a href="https://www.youtube.com/@femmeoriginelle">YouTube @femmeoriginelle</a> · <a href="https://www.facebook.com/search/top?q=Femme%20Originelle">Facebook Femme Originelle</a></p>
-  <p><a href="#newsletter">Newsletter</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a> · <a href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a></p>
+  <p><a href="#newsletter">Newsletter</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">CGV</a> · <a href="mentions-legales.html#confidentialite">Confidentialité</a> · <a href="mailto:nadege@femmeoriginelle.fr">nadege@femmeoriginelle.fr</a></p>
 </footer>
 
-</body>
+<script>document.querySelectorAll("[data-offre]").forEach(a=>a.addEventListener("click",()=>{const s=document.getElementById("offre");if(s)s.value=a.dataset.offre;}));</script></body>
 </html>
