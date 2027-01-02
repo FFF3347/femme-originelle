@@ -68,7 +68,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://99e1-nadege.systeme.io">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/nadege-portrait-360.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
   --porcelaine:#F5F2ED; --ombre:#EEE8DF;
@@ -165,7 +167,7 @@ form{width:100%}
   <img class="logo-eclat-calme" src="images/logo-eclat-calme.svg" width="72" height="72" alt="Femme Originelle — L’Éclat Calme">
   <div class="eyebrow">Femme Originelle</div>
   <h1>Retrouver ce que vous êtes vraiment</h1><p class="baseline">L’art d’agrandir sa vie au féminin · Corps · Identité · Longévité</p>
-  <p>Avant ce qu'on vous a appris à croire.</p><img class="hero-photo" src="images/nadege-portrait.jpg" width="713" height="720" alt="Portrait de Nadège, naturopathe" fetchpriority="high"><p style="margin-top:1rem">Nadège, naturopathe à Pau et en visio, accompagne les femmes qui portent beaucoup.</p>
+  <p>Avant ce qu'on vous a appris à croire.</p><img class="hero-photo" src="images/nadege-portrait-360.webp" srcset="images/nadege-portrait-360.webp 360w, images/nadege-portrait.jpg 713w" sizes="176px" width="713" height="720" decoding="async" alt="Portrait de Nadège, naturopathe" fetchpriority="high"><p style="margin-top:1rem">Nadège, naturopathe à Pau et en visio, accompagne les femmes qui portent beaucoup.</p>
   <a class="btn" href="#offres">Découvrir les offres</a><p class="reassurance">Code et Espace Originel en autonomie · Diamant Originel sur candidature</p>
 </header>
 <div class="bandeau-or">Code Originel · Espace Originel · Diamant Originel</div>
@@ -183,7 +185,7 @@ form{width:100%}
     <h2>Trois offres</h2>
     <div class="grille">
       <article class="carte">
-        <img class="img-code" src="images/code-originel-charte.webp" width="1420" height="840" alt="Chemin de pierres au lever du soleil, paysage calme aux tons sable et sauge" loading="lazy">
+        <img class="img-code" src="images/code-originel-charte-760.webp" srcset="images/code-originel-charte-760.webp 760w, images/code-originel-charte.webp 1420w" sizes="(max-width: 640px) 92vw, 370px" width="1420" height="840" decoding="async" alt="Chemin de pierres au lever du soleil, paysage calme aux tons sable et sauge" loading="lazy">
         <div class="n">Première porte · en autonomie</div>
         <h3>Code Originel</h3>
         <div class="format">Accès en autonomie, ouverture en préparation</div>
@@ -192,7 +194,7 @@ form{width:100%}
         <a href="#newsletter">Être informée de l’ouverture</a>
       </article>
       <article class="carte">
-        <img class="img-espace" src="images/espace-originel-charte.webp" width="1420" height="840" alt="Salon lumineux ouvert sur un jardin, tons ivoire, sable et sauge" loading="lazy">
+        <img class="img-espace" src="images/espace-originel-charte-760.webp" srcset="images/espace-originel-charte-760.webp 760w, images/espace-originel-charte.webp 1420w" sizes="(max-width: 640px) 92vw, 370px" width="1420" height="840" decoding="async" alt="Salon lumineux ouvert sur un jardin, tons ivoire, sable et sauge" loading="lazy">
         <div class="n">Parcours · en autonomie</div>
         <h3>Espace Originel</h3>
         <div class="format">12 semaines, à votre rythme</div>
@@ -201,7 +203,7 @@ form{width:100%}
         <a href="le-chemin-originel.html">Découvrir l’Espace Originel</a>
       </article>
       <article class="carte">
-        <img class="img-diamant" src="images/diamant-originel-charte.webp" width="1420" height="840" alt="Diamant de cristal projetant un arc-en-ciel sur une surface sable" loading="lazy">
+        <img class="img-diamant" src="images/diamant-originel-charte-760.webp" srcset="images/diamant-originel-charte-760.webp 760w, images/diamant-originel-charte.webp 1420w" sizes="(max-width: 640px) 92vw, 370px" width="1420" height="840" decoding="async" alt="Diamant de cristal projetant un arc-en-ciel sur une surface sable" loading="lazy">
         <div class="n">Accompagnement de près · sur candidature</div>
         <h3>Diamant Originel</h3>
         <div class="format">Première année · 6 femmes maximum</div>
@@ -250,7 +252,7 @@ form{width:100%}
 <section class="contact candidature" id="contact"><div class="wrap"><h2>Candidater au Diamant Originel</h2>
 <p>Quelques mots suffisent, sans engagement. Je vous répondrai personnellement sous 5 jours ouvrés. Si votre demande peut correspondre à un accompagnement, je vous proposerai un échange en visio pour en parler.</p>
 <!-- Formulaire candidature Systeme.io intégré : aucun test d'envoi effectué. Lien direct candidature non diffusé publiquement. -->
-<div class="systeme-form" aria-label="Formulaire de candidature Femme Originelle">
+<div class="systeme-form" role="region" aria-label="Formulaire de candidature Femme Originelle">
 <script id="form-script-tag-26709478" src="https://99e1-nadege.systeme.io/public/remote/page/47d9ca1c06bfbde8d9f4ba4a0d7e5e8dd8d2e36c.js"></script>
 </div>
 <p class="reassurance">Vos informations servent uniquement à traiter votre candidature, via Systeme.io. Voir <a href="mentions-legales.html#confidentialite" style="color:var(--or)">confidentialité</a>. Vous pouvez aussi écrire à <a href="mailto:nadege@femmeoriginelle.fr" style="color:var(--or)">nadege@femmeoriginelle.fr</a>.</p><div class="confirmation" id="confirmation" role="status">Merci, votre candidature est bien reçue. Je vous répondrai personnellement sous 5 jours ouvrés.</div>
@@ -262,7 +264,7 @@ form{width:100%}
     <h2>Recevoir les lettres de Femme Originelle</h2>
     <p>Une lettre mensuelle, douce et sans pression : naturopathie, cycles, corps et ce qui aide à ne plus seulement tenir.</p>
     <!-- Formulaire newsletter Systeme.io intégré, double opt-in côté Systeme.io : aucun test d'envoi effectué. -->
-<div class="systeme-form" aria-label="Inscription à la newsletter Femme Originelle">
+<div class="systeme-form" role="region" aria-label="Inscription à la newsletter Femme Originelle">
 <script id="form-script-tag-26709423" src="https://99e1-nadege.systeme.io/public/remote/page/6ebcc9ce2d8d7fc9e4b36fb9fb5f53f0a4efbe07.js"></script>
 </div>
 <p class="note">Vous recevrez un e-mail de confirmation (double opt-in) et pourrez vous désinscrire à tout moment. Vos données servent uniquement à l'envoi de cette lettre, via Systeme.io. Voir <a href="mentions-legales.html#confidentialite">confidentialité</a>. <a href="https://99e1-nadege.systeme.io/newsletter-femme-originelle">Ouvrir le formulaire newsletter</a> si l'intégration ne s'affiche pas.</p>
